@@ -1,0 +1,18 @@
+{
+  "name": "AWASR Field GIS",
+  "short_name": "AWASR GIS",
+  "description": "Connected Field Operations for AWASR Oman Telecommunications Field Engineers",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#161C30",
+  "theme_color": "#74158C",
+  "icons": [
+    {
+      "src": "/awasr-logo.png",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

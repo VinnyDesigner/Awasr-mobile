@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 48" fill="none" role="img" aria-label="AWASR Oman Logo">
+  <defs>
+    <linearGradient id="awasrGrad" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#74158C" />
+      <stop offset="55%" stop-color="#AD008B" />
+      <stop offset="100%" stop-color="#009CA6" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="4" width="40" height="40" rx="12" fill="url(#awasrGrad)" />
+  <path d="M22 12L12.5 34H17.2L19.4 28.6H24.6L26.8 34H31.5L22 12ZM20.8 24.8L22 21.6L23.2 24.8H20.8Z" fill="#FFFFFF" />
+  <circle cx="34" cy="14" r="3" fill="#009CA6" stroke="#FFFFFF" stroke-width="1.5" />
+  <text x="52" y="25" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-weight="800" font-size="20" letter-spacing="1.4" fill="#161C30">AWASR</text>
+  <text x="52" y="38" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-weight="600" font-size="9.5" letter-spacing="2.2" fill="#009CA6">FIELD GIS • OMAN</text>
+</svg>

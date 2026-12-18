@@ -1,0 +1,165 @@
+@import "tailwindcss";
+@import "@arcgis/core/assets/esri/themes/light/main.css";
+
+@theme {
+  --color-awasr-purple: #74158C;
+  --color-awasr-magenta: #AD008B;
+  --color-awasr-teal: #009CA6;
+  --color-awasr-midnight: #161C30;
+  --color-awasr-bg: #F5F7FB;
+  --color-awasr-surface: #FFFFFF;
+  --color-awasr-text: #172033;
+  --color-awasr-muted: #64748B;
+  --color-awasr-success: #16A34A;
+  --color-awasr-warning: #D97706;
+  --color-awasr-error: #DC2626;
+
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+:root {
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --awasr-purple: #74158C;
+  --awasr-magenta: #AD008B;
+  --awasr-teal: #009CA6;
+  --awasr-midnight: #161C30;
+  --awasr-bg: #F5F7FB;
+  --awasr-surface: #FFFFFF;
+  --awasr-text: #172033;
+  --awasr-muted: #64748B;
+  --awasr-success: #16A34A;
+  --awasr-warning: #D97706;
+  --awasr-error: #DC2626;
+}
+
+* {
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  color: var(--awasr-text);
+}
+
+/* Crystal Glass Ambient Viewport Canvas */
+.crystal-viewport-bg {
+  background:
+    radial-gradient(circle at 12% 14%, rgba(116, 21, 140, 0.14) 0%, transparent 45%),
+    radial-gradient(circle at 88% 20%, rgba(0, 156, 166, 0.16) 0%, transparent 46%),
+    radial-gradient(circle at 75% 86%, rgba(173, 0, 139, 0.11) 0%, transparent 48%),
+    linear-gradient(165deg, #EEF2FA 0%, #F5F0FA 50%, #EAF7F8 100%);
+}
+
+/* Crystal Glass Surface Primitives */
+.crystal-card {
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(18px) saturate(165%);
+  -webkit-backdrop-filter: blur(18px) saturate(165%);
+  border: 1px solid rgba(255, 255, 255, 0.84);
+  box-shadow:
+    0 8px 28px rgba(22, 28, 48, 0.06),
+    inset 0 1px 0 rgba(255, 255, 255, 0.92);
+}
+
+.crystal-card-strong {
+  background: rgba(255, 255, 255, 0.86);
+  backdrop-filter: blur(24px) saturate(185%);
+  -webkit-backdrop-filter: blur(24px) saturate(185%);
+  border: 1px solid rgba(255, 255, 255, 0.94);
+  box-shadow:
+    0 12px 36px rgba(22, 28, 48, 0.1),
+    inset 0 1px 0 rgba(255, 255, 255, 0.96);
+}
+
+.crystal-dark {
+  background: linear-gradient(
+    138deg,
+    rgba(22, 28, 48, 0.9) 0%,
+    rgba(75, 19, 97, 0.88) 54%,
+    rgba(116, 21, 140, 0.86) 100%
+  );
+  backdrop-filter: blur(22px) saturate(170%);
+  -webkit-backdrop-filter: blur(22px) saturate(170%);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  box-shadow:
+    0 14px 36px rgba(22, 28, 48, 0.25),
+    inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+.crystal-bar {
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(22px) saturate(180%);
+  -webkit-backdrop-filter: blur(22px) saturate(180%);
+  border-color: rgba(255, 255, 255, 0.85);
+}
+
+.crystal-input {
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(148, 163, 184, 0.38);
+  box-shadow: inset 0 1px 2px rgba(22, 28, 48, 0.03);
+}
+
+.crystal-pill {
+  background: rgba(255, 255, 255, 0.76);
+  backdrop-filter: blur(14px) saturate(160%);
+  -webkit-backdrop-filter: blur(14px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.88);
+  box-shadow: 0 4px 14px rgba(22, 28, 48, 0.06);
+}
+
+/* Custom scrollbar for mobile view */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Outdoor high-contrast touch-target utility */
+.touch-target {
+  min-width: 44px;
+  min-height: 44px;
+}
+
+/* ArcGIS MapView clean mobile overrides */
+.esri-view {
+  outline: none !important;
+}
+.esri-view .esri-view-surface--inset-outline:focus::after {
+  outline: none !important;
+}
+.esri-attribution {
+  font-size: 9.5px !important;
+  background: rgba(255, 255, 255, 0.78) !important;
+  backdrop-filter: blur(8px);
+}
+
+/* Subtle GPS pulse ring */
+@keyframes gpsPulse {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.75;
+  }
+  70% {
+    transform: scale(2.1);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(2.1);
+    opacity: 0;
+  }
+}
+
+.gps-pulse-ring {
+  animation: gpsPulse 2.2s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+}
